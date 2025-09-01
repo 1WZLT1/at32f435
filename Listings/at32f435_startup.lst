@@ -1,0 +1,248 @@
+
+
+
+ARM Macro Assembler    Page 1 
+
+
+    1 00000000 00000400 
+                       Stack_Size
+                               EQU              0x00000400
+    2 00000000                 AREA             STACK, NOINIT, READWRITE, ALIGN
+=3
+    3 00000000         Stack_Mem
+                               SPACE            Stack_Size  ;Stack_Mem labelÃû 
+                                                            stack_size ÉêÇë³¤¶È
+                                                             SPACE¾ÍÊÇÉêÇëÄ³Ò»³
+                                                            ¤¶ÈµÄÄÚ´æ²¢ÇÒ²»³õÊ¼
+                                                            »¯
+    4 00000400         __initial_sp
+    5 00000400         
+    6 00000400 00000800 
+                       Heap_Size
+                               EQU              0x00000800
+    7 00000400                 AREA             STACK, NOINIT, READWRITE, ALIGN
+=3
+    8 00000400         __heap_base
+    9 00000400         Heap_Mem
+                               SPACE            Heap_Size
+   10 00000C00         __heap_limit
+   11 00000C00         ;*******************************************************
+                       ****************;
+   12 00000C00                 AREA             RESET, DATA, READONLY
+   13 00000000                 EXPORT           __Vectors
+   14 00000000                 EXPORT           __Vectors_End
+   15 00000000                 EXPORT           __Vectors_Size
+   16 00000000         
+   17 00000000 00000000 
+                       __Vectors
+                               DCD              __initial_sp
+   18 00000004 00000000        DCD              Reset_Handler
+   19 00000008         __Vectors_End
+   20 00000008         
+   21 00000008 00000008 
+                       __Vectors_Size
+                               DCD              __Vectors_End - __Vectors
+   22 0000000C         
+   23 0000000C         
+   24 0000000C                 AREA             |.text|, CODE, READONLY
+   25 00000000         Reset_Handler
+                               PROC
+   26 00000000                 EXPORT           Reset_Handler  [WEAK]
+   27 00000000                 IMPORT           __main
+   28 00000000                 IMPORT           SystemInit
+   29 00000000 4801            LDR              R0, =SystemInit
+   30 00000002 4780            BLX              R0          ;l¶¼ÖªµÀÊÇ¸Ä±älrµÄÖ
+                                                            µ x±íÊ¾»á°´ÕÕº¯ÊýÈ¥
+                                                            ¶Ô»ã±àÖ¸Áî¼¯ÊÊÅä th
+                                                            rumbÎª1
+   31 00000004 4801            LDR              R0, =__main
+   32 00000006 4700            BX               R0
+   33 00000008                 ENDP
+   34 00000008         
+   35 00000008         
+   36 00000008                 EXPORT           __initial_sp ;Õâ¸öÒ»¶¨ÒªÐ´
+   37 00000008         
+   38 00000008         
+
+
+
+ARM Macro Assembler    Page 2 
+
+
+   39 00000008                 END
+              00000000 
+              00000000 
+Command Line: --debug --xref --diag_suppress=9931 --cpu=Cortex-M4.fp.sp --apcs=
+interwork --depend=.\objects\at32f435_startup.d -o.\objects\at32f435_startup.o 
+-I.\RTE\_Target_1 -IC:\Users\Dell\AppData\Local\Arm\Packs\ArteryTek\AT32F435_43
+7_DFP\2.2.3\Device\Include -IC:\Keil_v5\ARM\CMSIS\Include --predefine="__UVISIO
+N_VERSION SETA 529" --predefine="AT32F435CGU7 SETA 1" --list=.\listings\at32f43
+5_startup.lst cmsis\at32f435_startup.s
+
+
+
+ARM Macro Assembler    Page 1 Alphabetic symbol ordering
+Relocatable symbols
+
+Heap_Mem 00000400
+
+Symbol: Heap_Mem
+   Definitions
+      At line 9 in file cmsis\at32f435_startup.s
+   Uses
+      None
+Comment: Heap_Mem unused
+STACK 00000000
+
+Symbol: STACK
+   Definitions
+      At line 2 in file cmsis\at32f435_startup.s
+   Uses
+      None
+Comment: STACK unused
+Stack_Mem 00000000
+
+Symbol: Stack_Mem
+   Definitions
+      At line 3 in file cmsis\at32f435_startup.s
+   Uses
+      None
+Comment: Stack_Mem unused
+__heap_base 00000400
+
+Symbol: __heap_base
+   Definitions
+      At line 8 in file cmsis\at32f435_startup.s
+   Uses
+      None
+Comment: __heap_base unused
+__heap_limit 00000C00
+
+Symbol: __heap_limit
+   Definitions
+      At line 10 in file cmsis\at32f435_startup.s
+   Uses
+      None
+Comment: __heap_limit unused
+__initial_sp 00000400
+
+Symbol: __initial_sp
+   Definitions
+      At line 4 in file cmsis\at32f435_startup.s
+   Uses
+      At line 17 in file cmsis\at32f435_startup.s
+      At line 36 in file cmsis\at32f435_startup.s
+
+6 symbols
+
+
+
+ARM Macro Assembler    Page 1 Alphabetic symbol ordering
+Relocatable symbols
+
+RESET 00000000
+
+Symbol: RESET
+   Definitions
+      At line 12 in file cmsis\at32f435_startup.s
+   Uses
+      None
+Comment: RESET unused
+__Vectors 00000000
+
+Symbol: __Vectors
+   Definitions
+      At line 17 in file cmsis\at32f435_startup.s
+   Uses
+      At line 13 in file cmsis\at32f435_startup.s
+      At line 21 in file cmsis\at32f435_startup.s
+
+__Vectors_End 00000008
+
+Symbol: __Vectors_End
+   Definitions
+      At line 19 in file cmsis\at32f435_startup.s
+   Uses
+      At line 14 in file cmsis\at32f435_startup.s
+      At line 21 in file cmsis\at32f435_startup.s
+
+__Vectors_Size 00000008
+
+Symbol: __Vectors_Size
+   Definitions
+      At line 21 in file cmsis\at32f435_startup.s
+   Uses
+      At line 15 in file cmsis\at32f435_startup.s
+Comment: __Vectors_Size used once
+4 symbols
+
+
+
+ARM Macro Assembler    Page 1 Alphabetic symbol ordering
+Relocatable symbols
+
+.text 00000000
+
+Symbol: .text
+   Definitions
+      At line 24 in file cmsis\at32f435_startup.s
+   Uses
+      None
+Comment: .text unused
+Reset_Handler 00000000
+
+Symbol: Reset_Handler
+   Definitions
+      At line 25 in file cmsis\at32f435_startup.s
+   Uses
+      At line 18 in file cmsis\at32f435_startup.s
+      At line 26 in file cmsis\at32f435_startup.s
+
+2 symbols
+
+
+
+ARM Macro Assembler    Page 1 Alphabetic symbol ordering
+Absolute symbols
+
+Heap_Size 00000800
+
+Symbol: Heap_Size
+   Definitions
+      At line 6 in file cmsis\at32f435_startup.s
+   Uses
+      At line 9 in file cmsis\at32f435_startup.s
+Comment: Heap_Size used once
+Stack_Size 00000400
+
+Symbol: Stack_Size
+   Definitions
+      At line 1 in file cmsis\at32f435_startup.s
+   Uses
+      At line 3 in file cmsis\at32f435_startup.s
+Comment: Stack_Size used once
+2 symbols
+
+
+
+ARM Macro Assembler    Page 1 Alphabetic symbol ordering
+External symbols
+
+SystemInit 00000000
+
+Symbol: SystemInit
+   Definitions
+      At line 28 in file cmsis\at32f435_startup.s
+   Uses
+      At line 29 in file cmsis\at32f435_startup.s
+Comment: SystemInit used once
+__main 00000000
+
+Symbol: __main
+   Definitions
+      At line 27 in file cmsis\at32f435_startup.s
+   Uses
+      At line 31 in file cmsis\at32f435_startup.s
+Comment: __main used once
+2 symbols
+351 symbols in table

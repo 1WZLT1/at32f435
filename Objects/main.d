@@ -1,0 +1,10 @@
+.\objects\main.o: user\main.c
+.\objects\main.o: .\cmsis\at32f435_437.h
+.\objects\main.o: .\cmsis\core_support\core_cm4.h
+.\objects\main.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\main.o: .\cmsis\core_support\cmsis_version.h
+.\objects\main.o: .\cmsis\core_support\cmsis_compiler.h
+.\objects\main.o: .\cmsis\core_support\cmsis_armcc.h
+.\objects\main.o: .\cmsis\core_support\mpu_armv7.h
+.\objects\main.o: C:\Users\Dell\AppData\Local\Arm\Packs\ArteryTek\AT32F435_437_DFP\2.2.3\Device\Include\system_at32f435_437.h
+.\objects\main.o: .\user\system_at32f435.h

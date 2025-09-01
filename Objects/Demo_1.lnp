@@ -1,0 +1,9 @@
+--cpu=Cortex-M4.fp.sp
+".\objects\at32f435_startup.o"
+".\objects\main.o"
+".\objects\system_at32f435.o"
+".\objects\at32f435_437_crm.o"
+--strict --scatter ".\Objects\Demo_1.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list ".\Listings\Demo_1.map" -o .\Objects\Demo_1.axf
