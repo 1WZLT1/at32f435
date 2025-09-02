@@ -1,0 +1,12 @@
+.\objects\at32f435_init.o: user\at32f435_Init.c
+.\objects\at32f435_init.o: user\at32F435_Init.h
+.\objects\at32f435_init.o: .\cmsis\at32f435_437.h
+.\objects\at32f435_init.o: .\cmsis\core_support\core_cm4.h
+.\objects\at32f435_init.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\at32f435_init.o: .\cmsis\core_support\cmsis_version.h
+.\objects\at32f435_init.o: .\cmsis\core_support\cmsis_compiler.h
+.\objects\at32f435_init.o: .\cmsis\core_support\cmsis_armcc.h
+.\objects\at32f435_init.o: .\cmsis\core_support\mpu_armv7.h
+.\objects\at32f435_init.o: C:\Users\Dell\AppData\Local\Arm\Packs\ArteryTek\AT32F435_437_DFP\2.2.3\Device\Include\system_at32f435_437.h
+.\objects\at32f435_init.o: .\firmware\at32f435_437_crm.h
+.\objects\at32f435_init.o: .\firmware\at32f435_437_pwc.h

@@ -1,0 +1,10 @@
+.\objects\clock_test.o: user\Clock_Test.c
+.\objects\clock_test.o: user\Clock_Test.h
+.\objects\clock_test.o: .\cmsis\at32f435_437.h
+.\objects\clock_test.o: .\cmsis\core_support\core_cm4.h
+.\objects\clock_test.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\clock_test.o: .\cmsis\core_support\cmsis_version.h
+.\objects\clock_test.o: .\cmsis\core_support\cmsis_compiler.h
+.\objects\clock_test.o: .\cmsis\core_support\cmsis_armcc.h
+.\objects\clock_test.o: .\cmsis\core_support\mpu_armv7.h
+.\objects\clock_test.o: C:\Users\Dell\AppData\Local\Arm\Packs\ArteryTek\AT32F435_437_DFP\2.2.3\Device\Include\system_at32f435_437.h

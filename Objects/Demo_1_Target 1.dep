@@ -1,9 +1,9 @@
 Dependencies for Project 'Demo_1', Target 'Target 1': (DO NOT MODIFY !)
 CompilerVersion: 5060750::V5.06 update 6 (build 750)::ARMCC
 F (.\cmsis\at32f435_startup.s)(0x68B5813E)(--cpu Cortex-M4.fp.sp -g --apcs=interwork -I.\RTE\_Target_1-IC:\Users\Dell\AppData\Local\Arm\Packs\ArteryTek\AT32F435_437_DFP\2.2.3\Device\Include-IC:\Keil_v5\ARM\CMSIS\Include--pd "__UVISION_VERSION SETA 529" --pd "AT32F435CGU7 SETA 1"--list .\listings\at32f435_startup.lst --xref -o .\objects\at32f435_startup.o --depend .\objects\at32f435_startup.d)
-F (.\user\main.c)(0x68B581AF)(--c99 --gnu -c --cpu Cortex-M4.fp.sp -g -O0 --apcs=interwork --split_sections -I .\cmsis -I .\user -I .\cmsis\core_support -I .\firmware-I.\RTE\_Target_1-IC:\Users\Dell\AppData\Local\Arm\Packs\ArteryTek\AT32F435_437_DFP\2.2.3\Device\Include-IC:\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="529" -DAT32F435CGU7 -DAT32F435CGU7-o .\objects\main.o --omf_browse .\objects\main.crf --depend .\objects\main.d)
+F (.\user\main.c)(0x68B68F18)(--c99 --gnu -c --cpu Cortex-M4.fp.sp -g -O0 --apcs=interwork --split_sections -I .\cmsis -I .\user -I .\cmsis\core_support -I .\firmware-I.\RTE\_Target_1-IC:\Users\Dell\AppData\Local\Arm\Packs\ArteryTek\AT32F435_437_DFP\2.2.3\Device\Include-IC:\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="529" -DAT32F435CGU7 -DAT32F435CGU7-o .\objects\main.o --omf_browse .\objects\main.crf --depend .\objects\main.d)
 I (.\cmsis\at32f435_437.h)(0x68B50A3E)
-I (.\cmsis\core_support\core_cm4.h)(0x68B4F976)
+I (.\cmsis\core_support\core_cm4.h)(0x68B68E11)
 I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5D9AD218)
 I (.\cmsis\core_support\cmsis_version.h)(0x68B4F976)
 I (.\cmsis\core_support\cmsis_compiler.h)(0x68B4F976)
@@ -11,17 +11,42 @@ I (.\cmsis\core_support\cmsis_armcc.h)(0x68B4F976)
 I (.\cmsis\core_support\mpu_armv7.h)(0x68B4F976)
 I (C:\Users\Dell\AppData\Local\Arm\Packs\ArteryTek\AT32F435_437_DFP\2.2.3\Device\Include\system_at32f435_437.h)(0x678F2D3C)
 I (.\user\system_at32f435.h)(0x68B54FCD)
-F (.\user\system_at32f435.c)(0x68B57A40)(--c99 --gnu -c --cpu Cortex-M4.fp.sp -g -O0 --apcs=interwork --split_sections -I .\cmsis -I .\user -I .\cmsis\core_support -I .\firmware-I.\RTE\_Target_1-IC:\Users\Dell\AppData\Local\Arm\Packs\ArteryTek\AT32F435_437_DFP\2.2.3\Device\Include-IC:\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="529" -DAT32F435CGU7 -DAT32F435CGU7-o .\objects\system_at32f435.o --omf_browse .\objects\system_at32f435.crf --depend .\objects\system_at32f435.d)
+F (.\user\system_at32f435.c)(0x68B6BBA8)(--c99 --gnu -c --cpu Cortex-M4.fp.sp -g -O0 --apcs=interwork --split_sections -I .\cmsis -I .\user -I .\cmsis\core_support -I .\firmware-I.\RTE\_Target_1-IC:\Users\Dell\AppData\Local\Arm\Packs\ArteryTek\AT32F435_437_DFP\2.2.3\Device\Include-IC:\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="529" -DAT32F435CGU7 -DAT32F435CGU7-o .\objects\system_at32f435.o --omf_browse .\objects\system_at32f435.crf --depend .\objects\system_at32f435.d)
 I (user\system_at32f435.h)(0x68B54FCD)
-I (.\firmware\at32f435_437_crm.h)(0x68B57999)
+I (.\firmware\at32f435_437_crm.h)(0x68B6A602)
 I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5D9AD218)
 I (.\cmsis\at32f435_437.h)(0x68B50A3E)
-I (.\cmsis\core_support\core_cm4.h)(0x68B4F976)
+I (.\cmsis\core_support\core_cm4.h)(0x68B68E11)
 I (.\cmsis\core_support\cmsis_version.h)(0x68B4F976)
 I (.\cmsis\core_support\cmsis_compiler.h)(0x68B4F976)
 I (.\cmsis\core_support\cmsis_armcc.h)(0x68B4F976)
 I (.\cmsis\core_support\mpu_armv7.h)(0x68B4F976)
 I (C:\Users\Dell\AppData\Local\Arm\Packs\ArteryTek\AT32F435_437_DFP\2.2.3\Device\Include\system_at32f435_437.h)(0x678F2D3C)
-F (.\firmware\at32f435_437_crm.c)(0x68B56D93)(--c99 --gnu -c --cpu Cortex-M4.fp.sp -g -O0 --apcs=interwork --split_sections -I .\cmsis -I .\user -I .\cmsis\core_support -I .\firmware-I.\RTE\_Target_1-IC:\Users\Dell\AppData\Local\Arm\Packs\ArteryTek\AT32F435_437_DFP\2.2.3\Device\Include-IC:\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="529" -DAT32F435CGU7 -DAT32F435CGU7-o .\objects\at32f435_437_crm.o --omf_browse .\objects\at32f435_437_crm.crf --depend .\objects\at32f435_437_crm.d)
-I (firmware\at32f435_437_crm.h)(0x68B57999)
+F (.\user\Clock_Test.c)(0x68B693E0)(--c99 --gnu -c --cpu Cortex-M4.fp.sp -g -O0 --apcs=interwork --split_sections -I .\cmsis -I .\user -I .\cmsis\core_support -I .\firmware-I.\RTE\_Target_1-IC:\Users\Dell\AppData\Local\Arm\Packs\ArteryTek\AT32F435_437_DFP\2.2.3\Device\Include-IC:\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="529" -DAT32F435CGU7 -DAT32F435CGU7-o .\objects\clock_test.o --omf_browse .\objects\clock_test.crf --depend .\objects\clock_test.d)
+I (user\Clock_Test.h)(0x68B68DCA)
+I (.\cmsis\at32f435_437.h)(0x68B50A3E)
+I (.\cmsis\core_support\core_cm4.h)(0x68B68E11)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5D9AD218)
+I (.\cmsis\core_support\cmsis_version.h)(0x68B4F976)
+I (.\cmsis\core_support\cmsis_compiler.h)(0x68B4F976)
+I (.\cmsis\core_support\cmsis_armcc.h)(0x68B4F976)
+I (.\cmsis\core_support\mpu_armv7.h)(0x68B4F976)
+I (C:\Users\Dell\AppData\Local\Arm\Packs\ArteryTek\AT32F435_437_DFP\2.2.3\Device\Include\system_at32f435_437.h)(0x678F2D3C)
+F (.\user\at32f435_Init.c)(0x68B6BBFA)(--c99 --gnu -c --cpu Cortex-M4.fp.sp -g -O0 --apcs=interwork --split_sections -I .\cmsis -I .\user -I .\cmsis\core_support -I .\firmware-I.\RTE\_Target_1-IC:\Users\Dell\AppData\Local\Arm\Packs\ArteryTek\AT32F435_437_DFP\2.2.3\Device\Include-IC:\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="529" -DAT32F435CGU7 -DAT32F435CGU7-o .\objects\at32f435_init.o --omf_browse .\objects\at32f435_init.crf --depend .\objects\at32f435_init.d)
+I (user\at32F435_Init.h)(0x68B69294)
+I (.\cmsis\at32f435_437.h)(0x68B50A3E)
+I (.\cmsis\core_support\core_cm4.h)(0x68B68E11)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5D9AD218)
+I (.\cmsis\core_support\cmsis_version.h)(0x68B4F976)
+I (.\cmsis\core_support\cmsis_compiler.h)(0x68B4F976)
+I (.\cmsis\core_support\cmsis_armcc.h)(0x68B4F976)
+I (.\cmsis\core_support\mpu_armv7.h)(0x68B4F976)
+I (C:\Users\Dell\AppData\Local\Arm\Packs\ArteryTek\AT32F435_437_DFP\2.2.3\Device\Include\system_at32f435_437.h)(0x678F2D3C)
+I (.\firmware\at32f435_437_crm.h)(0x68B6A602)
+I (.\firmware\at32f435_437_pwc.h)(0x68B6BBC1)
+F (.\firmware\at32f435_437_crm.c)(0x68B64CF2)(--c99 --gnu -c --cpu Cortex-M4.fp.sp -g -O0 --apcs=interwork --split_sections -I .\cmsis -I .\user -I .\cmsis\core_support -I .\firmware-I.\RTE\_Target_1-IC:\Users\Dell\AppData\Local\Arm\Packs\ArteryTek\AT32F435_437_DFP\2.2.3\Device\Include-IC:\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="529" -DAT32F435CGU7 -DAT32F435CGU7-o .\objects\at32f435_437_crm.o --omf_browse .\objects\at32f435_437_crm.crf --depend .\objects\at32f435_437_crm.d)
+I (firmware\at32f435_437_crm.h)(0x68B6A602)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5D9AD218)
+F (.\firmware\at32f435_437_pwc.c)(0x68B6BAE6)(--c99 --gnu -c --cpu Cortex-M4.fp.sp -g -O0 --apcs=interwork --split_sections -I .\cmsis -I .\user -I .\cmsis\core_support -I .\firmware-I.\RTE\_Target_1-IC:\Users\Dell\AppData\Local\Arm\Packs\ArteryTek\AT32F435_437_DFP\2.2.3\Device\Include-IC:\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="529" -DAT32F435CGU7 -DAT32F435CGU7-o .\objects\at32f435_437_pwc.o --omf_browse .\objects\at32f435_437_pwc.crf --depend .\objects\at32f435_437_pwc.d)
+I (firmware\at32f435_437_pwc.h)(0x68B6BBC1)
 I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5D9AD218)

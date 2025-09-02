@@ -91,8 +91,47 @@ typedef struct
     } clkint_bit;
   };
 	
-	uint32_t space[17];/*This section of space will be temporarily reserved*/
+	uint32_t space_1[8];/*This section of space will be temporarily reserved*/
 	
+  union
+  {
+    __IO uint32_t apb1en;
+    struct
+    {
+      __IO uint32_t tmr2en               : 1; /* [0] */
+      __IO uint32_t tmr3en               : 1; /* [1] */
+      __IO uint32_t tmr4en               : 1; /* [2] */
+      __IO uint32_t tmr5en               : 1; /* [3] */
+      __IO uint32_t tmr6en               : 1; /* [4] */
+      __IO uint32_t tmr7en               : 1; /* [5] */
+      __IO uint32_t tmr12en              : 1; /* [6] */
+      __IO uint32_t tmr13en              : 1; /* [7] */
+      __IO uint32_t adc14en              : 1; /* [8] */
+      __IO uint32_t reserved1            : 2; /* [10:9] */
+      __IO uint32_t wwdten               : 1; /* [11] */
+      __IO uint32_t reserved2            : 2; /* [13:12] */
+      __IO uint32_t spi2en               : 1; /* [14] */
+      __IO uint32_t spi3en               : 1; /* [15] */
+      __IO uint32_t reserved3            : 1; /* [16] */
+      __IO uint32_t usart2en             : 1; /* [17] */
+      __IO uint32_t usart3en             : 1; /* [18] */
+      __IO uint32_t uart4en              : 1; /* [19] */
+      __IO uint32_t uart5en              : 1; /* [20] */
+      __IO uint32_t i2c1en               : 1; /* [21] */
+      __IO uint32_t i2c2en               : 1; /* [22] */
+      __IO uint32_t i2c3en               : 1; /* [23] */
+      __IO uint32_t reserved4            : 1; /* [24] */
+      __IO uint32_t can1en               : 1; /* [25] */
+      __IO uint32_t can2en               : 1; /* [26] */
+      __IO uint32_t reserved5            : 1; /* [27] */
+      __IO uint32_t pwcen                : 1; /* [28] */
+      __IO uint32_t dacen                : 1; /* [29] */
+      __IO uint32_t uart7en              : 1; /* [30] */
+      __IO uint32_t uart8en              : 1; /* [31] */
+    } apb1en_bit;
+  };
+	
+	uint32_t space_2[8];
 	union
   {
 		__IO uint32_t misc1;

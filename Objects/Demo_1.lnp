@@ -2,7 +2,10 @@
 ".\objects\at32f435_startup.o"
 ".\objects\main.o"
 ".\objects\system_at32f435.o"
+".\objects\clock_test.o"
+".\objects\at32f435_init.o"
 ".\objects\at32f435_437_crm.o"
+".\objects\at32f435_437_pwc.o"
 --strict --scatter ".\Objects\Demo_1.sct"
 --summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
 --info sizes --info totals --info unused --info veneers
