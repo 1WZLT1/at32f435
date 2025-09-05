@@ -9,8 +9,8 @@ uint32_t Second_Counter;
 void DWT_Startup()
 {
 	CoreDebug->DEMCR |= CoreDebug_DEMCR_TRCENA_Msk;
-	DWT->CYCCNT = 0;          // 计数器清零
-	DWT->CTRL |= DWT_CTRL_CYCCNTENA_Msk;  // 使能周期计数
+	DWT->CYCCNT = 0;// 计数器清零
+	DWT->CTRL |= DWT_CTRL_CYCCNTENA_Msk;//使能周期计数
 }
 
 void System_Clock_Calculate(uint64_t System_Freq)
@@ -19,7 +19,7 @@ void System_Clock_Calculate(uint64_t System_Freq)
 		if(cycles - cycles_offset > System_Freq)
 		{
 			 Second_Counter += 1;
-       cycles_offset += System_Freq;           // 更新上一次参考点
+       cycles_offset  += System_Freq;// 更新上一次参考点
 		}
 }
 
